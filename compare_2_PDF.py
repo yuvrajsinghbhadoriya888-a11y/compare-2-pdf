@@ -12,3 +12,8 @@ def generate_hash(file_path):
     return hash_object.hexdigest()
 hash1 = generate_hash(pdf1)
 hash2 = generate_hash(pdf2)
+
+if hash1 == hash2:
+    print("The PDF files are identical.")
+else:
+    print("The PDF files are different.")

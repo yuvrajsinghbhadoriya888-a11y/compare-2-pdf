@@ -8,3 +8,5 @@ def generate_hash(file_path):
     with open(file_path, "rb") as file:
       for chunk in iter(lambda: file.read(4096), b""):
        hash_object.update(chunk)
+
+    return hash_object.hexdigest()

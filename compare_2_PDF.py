@@ -10,3 +10,5 @@ def generate_hash(file_path):
        hash_object.update(chunk)
 
     return hash_object.hexdigest()
+hash1 = generate_hash(pdf1)
+hash2 = generate_hash(pdf2)
